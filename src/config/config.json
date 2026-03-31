@@ -1,14 +1,14 @@
 {
   "site": {
-    "title": "FinProX",
-    "base_url": "https://finprox-nextjs.vercel.app",
+    "title": "BizBuild",
+    "base_url": "https://bizbuild.org",
     "base_path": "/",
     "trailing_slash": false,
     "favicon": "/images/favicon.png",
     "logo": "/images/logo.png",
     "logo_width": "160",
     "logo_height": "40",
-    "logo_text": "FinProX"
+    "logo_text": "BizBuild"
   },
 
   "settings": {
@@ -21,15 +21,15 @@
   "params": {
     "contact_form_action": "#",
     "apply_form_action": "#",
-    "copyright": "Designed And Developed by [Themefisher](https://themefisher.com)",
-    "footer_text": "Smart financial management for modern businesses.",
-    "mail": "finprox@gmail.com"
+    "copyright": "© 2023 BizBuild. A 501(c)(3) nonprofit organization.",
+    "footer_text": "Empowering the next generation of entrepreneurs and business professionals. #PlantTheSeed",
+    "mail": "contact@bizbuild.org"
   },
 
   "navigation_button": {
     "enable": true,
-    "label": "Sign Up",
-    "link": "/signup"
+    "label": "Get Involved",
+    "link": "/contact"
   },
 
   "google_tag_manager": {
@@ -38,8 +38,8 @@
   },
 
   "metadata": {
-    "meta_author": "Themefisher",
+    "meta_author": "BizBuild",
     "meta_image": "/images/og-image.png",
-    "meta_description": "FinProX help businesses create fast, performance-focused, scalable & secure website using the latest and revolutionary technologies."
+    "meta_description": "BizBuild is a 501(c)(3) nonprofit empowering the next generation by teaching kids the fundamentals of business through information, inspiration, and implementation."
   }
 }

@@ -1,8 +1,8 @@
 {
-  "name": "finprox-nextjs",
+  "name": "bizbuild-website",
   "version": "1.0.0",
-  "description": "FinProX help businesses create fast, performance-focused, scalable & secure website using the latest and revolutionary technologies.",
-  "author": "themefisher.com",
+  "description": "BizBuild is a 501(c)(3) nonprofit empowering the next generation by teaching kids the fundamentals of business through information, inspiration, and implementation.",
+  "author": "BizBuild",
   "license": "UNLICENSED",
   "packageManager": "yarn@1.22.22",
   "scripts": {

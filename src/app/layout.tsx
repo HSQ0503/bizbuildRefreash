@@ -34,7 +34,7 @@ export default function RootLayout({
         {/* favicon */}
         <link rel="shortcut icon" href={config.site.favicon} />
         {/* theme meta */}
-        <meta name="theme-name" content="finprox-nextjs" />
+        <meta name="theme-name" content="bizbuild" />
         <meta name="msapplication-TileColor" content="#000000" />
         <meta
           name="theme-color"
