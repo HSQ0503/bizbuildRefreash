@@ -1,0 +1,45 @@
+{
+  "site": {
+    "title": "FinProX",
+    "base_url": "https://finprox-nextjs.vercel.app",
+    "base_path": "/",
+    "trailing_slash": false,
+    "favicon": "/images/favicon.png",
+    "logo": "/images/logo.png",
+    "logo_width": "160",
+    "logo_height": "40",
+    "logo_text": "FinProX"
+  },
+
+  "settings": {
+    "searchable_folders": ["blog"],
+    "sticky_header": true,
+    "pagination": 2,
+    "blog_folder": "blog"
+  },
+
+  "params": {
+    "contact_form_action": "#",
+    "apply_form_action": "#",
+    "copyright": "Designed And Developed by [Themefisher](https://themefisher.com)",
+    "footer_text": "Smart financial management for modern businesses.",
+    "mail": "finprox@gmail.com"
+  },
+
+  "navigation_button": {
+    "enable": true,
+    "label": "Sign Up",
+    "link": "/signup"
+  },
+
+  "google_tag_manager": {
+    "enable": false,
+    "gtm_id": "GTM-XXXXXX"
+  },
+
+  "metadata": {
+    "meta_author": "Themefisher",
+    "meta_image": "/images/og-image.png",
+    "meta_description": "FinProX help businesses create fast, performance-focused, scalable & secure website using the latest and revolutionary technologies."
+  }
+}

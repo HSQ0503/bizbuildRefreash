@@ -1,0 +1,28 @@
+@utility bg-gradient {
+  @apply bg-linear-to-b from-[rgba(249,249,249,1)] from-[0.53%] to-white to-[83.28%];
+}
+
+/* form style */
+@utility form-input {
+  @apply w-full rounded-lg border-border/70 border bg-lighter px-5 py-4 text-text-dark placeholder:text-text/50 placeholder:text-base focus:border-primary  focus:ring-transparent;
+}
+
+@utility form-label {
+  @apply mb-2 block text-lg font-medium text-text-dark;
+}
+
+
+
+@utility corner-squircle {
+  corner-shape: squircle;
+}
+
+.has-em em {
+  @apply font-secondary italic font-normal;
+}
+
+@utility card-shadow {
+ box-shadow: 0px 8px 34px 0px #0000000D;
+
+}
+

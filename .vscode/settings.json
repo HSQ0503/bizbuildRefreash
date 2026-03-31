@@ -1,0 +1,10 @@
+{
+  "files.associations": {
+    "*.mdx": "markdown"
+  },
+  "tailwindCSS.experimental.configFile": "src/styles/main.css",
+  "cSpell.words": [
+    "signup",
+    "squircle"
+  ]
+}

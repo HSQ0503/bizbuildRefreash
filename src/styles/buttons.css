@@ -1,0 +1,17 @@
+.btn {
+  @apply inline-block rounded-full border border-transparent px-7.5 py-3 font-normal text-lg transition-all duration-500 cursor-pointer;
+}
+
+.btn-primary {
+  @apply border-dark bg-dark   text-text-light hover:border-lighter hover:bg-lighter hover:text-text-dark!;
+}
+.btn-outline-primary {
+  @apply border-dark text-text-dark hover:bg-dark  bg-transparent hover:text-text-light;
+}
+
+.btn-secondary {
+  @apply border-lighter bg-lighter  text-text-dark hover:border-dark hover:bg-dark;
+}
+.btn-outline-secondary {
+  @apply border-lighter bg-transparent  text-text-light;
+}

@@ -1,0 +1,19 @@
+{
+  "main": [
+    {
+      "name": "Facebook",
+      "icon": "FaFacebook",
+      "url": "https://www.facebook.com/"
+    },
+    {
+      "name": "X",
+      "icon": "FaXTwitter",
+      "url": "https://x.com/"
+    },
+    {
+      "name": "Github",
+      "icon": "FaGithub",
+      "url": "https://www.github.com/"
+    }
+  ]
+}
