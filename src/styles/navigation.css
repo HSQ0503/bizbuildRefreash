@@ -32,6 +32,15 @@
   @apply border-white/30 text-white;
 }
 
+.header-hero .main-container {
+  @apply border-transparent;
+}
+
+.header-hero .main-container::before,
+.header-hero .main-container::after {
+  @apply bg-transparent;
+}
+
 /* navbar items */
 .navbar {
   @apply relative flex flex-wrap items-center justify-between py-6;
